@@ -13,5 +13,20 @@ const lang = 'da';
   canonicalPath="/404"
   noindex={true}
 >
+  {/*
+    The printed gavekort says mors.coffee/g/<code>. GitHub Pages has no
+    server-side redirects and no page at that path, so it serves this one:
+    forward the code to EDB, where /g/<code> opens the card. Inline and first
+    in the body, so it runs before the 404 content is drawn.
+  */}
+  <script is:inline>
+    (function () {
+      var m = location.pathname.match(/^\/g\/([^\/]+)\/?$/i);
+      if (!m) return;
+      var code;
+      try { code = decodeURIComponent(m[1]); } catch (e) { code = m[1]; }
+      location.replace('https://edb.mors.coffee/g/' + encodeURIComponent(code));
+    })();
+  </script>
   <NotFoundPageBody lang={lang} />
 </PageLayout>
