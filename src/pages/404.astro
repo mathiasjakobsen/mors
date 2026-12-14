@@ -21,8 +21,10 @@ const lang = 'da';
   */}
   <script is:inline>
     (function () {
-      var m = location.pathname.match(/^\/g\/([^\/]+)\/?$/i);
+      // /g and /g/ alone go to the page where the code can be typed in.
+      var m = location.pathname.match(/^\/g(?:\/([^\/]*))?\/?$/i);
       if (!m) return;
+      if (!m[1]) return location.replace('https://edb.mors.coffee/g');
       var code;
       try { code = decodeURIComponent(m[1]); } catch (e) { code = m[1]; }
       location.replace('https://edb.mors.coffee/g/' + encodeURIComponent(code));
