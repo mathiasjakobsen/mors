@@ -52,11 +52,11 @@ Vi dækker ikke udgifter til fx transport eller overnatning i forbindelse med en
 
 ## Gavekort
 
-Et gavekort fra morˢ er digitalt. Du får et gavebevis med en QR-kode – på e-mail, når du køber online. Modtageren scanner koden og lægger kortet i Apple eller Google Wallet. Gavekortet gælder det, der står på det, og bruges ved at vise QR-koden i kaffebaren, hvor vi trækker én fra.
+Et gavekort fra morˢ er digitalt. Du får et gavebevis med en QR-kode – på e-mail, når du køber online. Køber du i kaffebaren, kan du også få et trykt gavekort, hvor vi skriver en kode efter adressen mors.coffee/g/. Modtageren scanner QR-koden eller skriver adressen med koden ind og lægger kortet i Apple eller Google Wallet. Gavekortet gælder det, der står på det, og bruges ved at vise QR-koden i kaffebaren, hvor vi trækker én fra.
 
 Gavekortet er **uden udløbsdato**. Det kan ikke byttes til kontanter, og et købt gavekort refunderes ikke – heller ikke, hvis kun en del af det er brugt.
 
-Den, der har QR-koden, kan bruge gavekortet, så pas på gavebeviset, som du ville passe på kontanter.
+Den, der har QR-koden eller koden fra det trykte gavekort, kan bruge gavekortet, så pas på gavebeviset og det trykte kort, som du ville passe på kontanter.
 
 **Fortrydelsesret ved køb online.** Køber du et gavekort online, har du 14 dages fortrydelsesret fra den dag, du modtager gavebeviset, så længe gavekortet ikke er taget i brug. Skriv til [hej@mors.coffee](mailto:hej@mors.coffee) inden fristen. Køber du gavekortet i kaffebaren, er der ingen fortrydelsesret.
 

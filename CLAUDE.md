@@ -26,18 +26,24 @@ The exceptions are technical or external, and they stay as they are:
 `CafeOrCoffeeShop` (a schema.org type), the `cafe-latte` menu id and the
 "Cafe latte" drink name, and the europeancoffeetrip.com/cafe/… URL.
 
-## Gift cards are digital
+## Gift cards are digital, with an optional printed card
 
-A morˢ gift card is **not** a physical clip card. It is sold in the kaffebar,
-and the customer receives a **digital gift certificate** (a PDF with a QR
-code). Scanning it opens `edb.mors.coffee/loyalty/<CODE>`, from which the
-recipient adds the card to **Apple or Google Wallet in one tap** — no app and
-no account. At the bar they show the QR code and the remaining count drops by
-one ("5× tilbage"). The certificate prints **"Uden udløbsdato"**, so the cards
-do not expire.
+A morˢ gift card is **not** a clip card. It is sold online or in the kaffebar,
+and the card itself always lives digitally: the customer receives a **digital
+gift certificate** (a PDF with a QR code). Scanning it opens
+`edb.mors.coffee/loyalty/<CODE>`, from which the recipient adds the card to
+**Apple or Google Wallet in one tap** — no app and no account. At the bar they
+show the QR code and the remaining count drops by one ("5× tilbage"). The
+certificate prints **"Uden udløbsdato"**, so the cards do not expire.
 
-Never describe them as clipped, punched, printed cards, or as something posted
-to the customer.
+Bought in the kaffebar, it can also come as a **printed gavekort**: staff write
+its 8-character code by hand after the printed address `mors.coffee/g/`. Typing
+that address in opens the same card (the site's 404 page forwards `/g/<code>`
+to EDB), and from there it goes into Wallet like any other. The printed card is
+a way in to the digital card, not a card of its own.
+
+Never describe them as clipped or punched, or as something posted to the
+customer.
 
 ## Content comes from the POS
 
