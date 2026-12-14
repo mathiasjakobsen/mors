@@ -35,8 +35,8 @@ Fristerne regnes fra kursets starttidspunkt.
 
 En købt billet refunderes ikke, men du kan flytte den:
 
-- **Mere end 48 timer før:** Du kan flytte din billet til en anden dato uden beregning.
-- **Mindre end 48 timer før, eller hvis du udebliver:** Billetten kan ikke flyttes.
+- **Mere end 7 dage før:** Du kan flytte din billet til en anden dato uden beregning.
+- **7 dage før eller mindre, eller hvis du udebliver:** Billetten kan ikke flyttes.
 
 En billet kan flyttes én gang til et kursus af samme type inden for 3 måneder fra den oprindelige dato, så længe der er ledige pladser.
 
